@@ -1,0 +1,35 @@
+{
+  "scene": "ceiling01",
+  "split": "engineering_only",
+  "source_file": "03_Эксперименты/f3_trace/run_01/inputs.npz",
+  "source_sha256": "6879befaef70502e16eb8440f1b0ea5df800ef3d01881a6fa9bb9728761fb955",
+  "sample_file": "data/ceiling01_s0_f0_f23.npz",
+  "sample_sha256": "946201d35faa74c0fa974f94f55e048103d6c4fe2a1c8647951ba547ce3373a7",
+  "sample_bytes": 290030,
+  "stream_index": 0,
+  "raw_seed": 11,
+  "input_spp": 1,
+  "frame_range": [
+    0,
+    23
+  ],
+  "frame_count": 24,
+  "fps": 60,
+  "resolution_hw": [
+    72,
+    128
+  ],
+  "signal_units": "усл. ед. линейной яркости (экспозиция = 1, без jitter/постобработки/накопления)",
+  "flow_units": "пиксели за кадр",
+  "flow_convention": "из текущего пикселя в предыдущий (previous - current), ось x вправо, ось y вниз; для t=0 равно (0, 0), для t>=1 равно (+1, 0)",
+  "valid_definition": "bool (T, H, W); False на кадре t=0 и в новом правом столбце x=127 при t>=1",
+  "surface_id": 1,
+  "depth_value": 1.0,
+  "normal_world": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "camera_x_formula": "(frame - 72) * 4 / 128",
+  "notes": "Плоская ортографическая сцена (пол z=0, панель z=2, источник в (0,0,1)), точные соответствия, без дробного движения и перекрытий."
+}
